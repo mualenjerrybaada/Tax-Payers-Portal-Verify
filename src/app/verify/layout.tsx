@@ -4,10 +4,11 @@ export default function VerifyLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <div className="min-h-full bg-[#ececec]">
-      <main className="mx-auto min-h-full max-w-lg px-4 py-5 sm:px-5 sm:py-6">
-        {children}
-      </main>
+    <div
+      className="min-h-full bg-[#ebebeb]"
+      style={{ fontFamily: "Arial, Helvetica, sans-serif" }}
+    >
+      <main className="mx-auto w-full max-w-[400px] px-4 pt-4">{children}</main>
     </div>
   );
 }

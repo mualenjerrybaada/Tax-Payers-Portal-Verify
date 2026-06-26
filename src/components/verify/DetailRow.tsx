@@ -5,9 +5,11 @@ interface DetailRowProps {
 
 export function DetailRow({ label, value }: DetailRowProps) {
   return (
-    <div className="grid grid-cols-[1fr_1.4fr] gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[140px_1fr]">
-      <dt className="text-[13px] leading-snug text-gray-500">{label}</dt>
-      <dd className="text-[13px] font-semibold leading-snug text-gray-900">
+    <div className="flex py-[10px]">
+      <dt className="w-[132px] shrink-0 text-[13.5px] leading-[18px] text-[#8a8a8a]">
+        {label}
+      </dt>
+      <dd className="min-w-0 flex-1 text-[13.5px] font-bold leading-[18px] text-[#2b2b2b]">
         {value}
       </dd>
     </div>
