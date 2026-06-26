@@ -1,6 +1,4 @@
-import { DocumentDetailsCard } from "@/components/verify/DocumentDetailsCard";
-import { StatusBanner } from "@/components/verify/StatusBanner";
-import { VerificationHeader } from "@/components/verify/VerificationHeader";
+import { VerificationView } from "@/components/verify/VerificationView";
 import {
   createInvalidFallback,
   getDocumentById,
@@ -18,11 +16,5 @@ export default async function VerificationPage({
   // Future: const document = await fetchDocumentFromApi(documentId);
   const document = getDocumentById(documentId) ?? createInvalidFallback(documentId);
 
-  return (
-    <div className="flex flex-col gap-3">
-      <VerificationHeader />
-      <StatusBanner status={document.status} label={document.statusLabel} />
-      <DocumentDetailsCard document={document} />
-    </div>
-  );
+  return <VerificationView document={document} />;
 }

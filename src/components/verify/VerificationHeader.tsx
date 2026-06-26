@@ -9,7 +9,7 @@ export function VerificationHeader() {
       <div className="flex min-w-0 items-center gap-[10px]">
         <GraLogo />
         <p className="truncate text-[15px] leading-[18px] tracking-[0.01em]">
-          <span className="font-bold text-[#333333]">MualenTech</span>{" "}
+          <span className="font-bold text-[#333333]">GRA</span>{" "}
           <span className="font-normal uppercase text-[#666666]">DOCUMENT CHECKER</span>
         </p>
       </div>
