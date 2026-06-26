@@ -49,11 +49,19 @@ docs/               # Product and engineering documentation
 
 | Phase | Focus | Status |
 |-------|-------|--------|
-| **1 — Foundation** | Project setup, home page, documentation | In progress |
-| **2 — Verification** | QR scan flow, public verification page, status display | Planned |
+| **1 — Foundation** | Project setup, home page, documentation | Complete |
+| **2 — Verification UI** | Cloned verification page at `/verify/demo` | Complete |
+| **3A — Dynamic Route** | `/v/[documentId]` mock-data verification route | Complete |
 | **3 — Issuance** | Document creation, QR generation, organization registry | Planned |
 | **4 — Administration** | Admin dashboard, document lifecycle management | Planned |
 | **5 — Platform** | Authentication, database, API layer, deployment | Planned |
+
+### Verification Routes
+
+| Route | Description |
+|-------|-------------|
+| `/verify/demo` | Static demo showing a valid document |
+| `/v/[documentId]` | Dynamic verification via mock data (e.g. `/v/TTAM226001548`) |
 
 ## Documentation
 

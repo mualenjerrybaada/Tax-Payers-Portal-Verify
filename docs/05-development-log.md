@@ -4,6 +4,31 @@ A chronological record of project progress and decisions.
 
 ---
 
+## 2026-06-26 — Phase 3A: Dynamic Verification Route
+
+### Completed
+
+- Added mock document registry at `src/lib/verify/mock-documents.ts` with four statuses: VALID, INVALID, EXPIRED, REVOKED
+- Added `getDocumentById()` helper for mock document lookup
+- Added dynamic route `/v/[documentId]` that renders the cloned verification UI with matching document data
+- Unknown document IDs render the same UI structure with INVALID DOCUMENT fallback (no redirect, no separate error page)
+- Refactored `StatusBanner` and `DocumentDetailsCard` to accept props without changing visual design
+- Kept `/verify/demo` working with the valid mock document
+
+### Decisions
+
+- **Mock data only** — no API routes, database, or backend integration yet
+- **Invalid fallback in-place** — missing IDs show INVALID state within the existing layout
+- **Status styling isolated** — only banner text color and icon color change per status; layout unchanged
+
+### Next Steps
+
+1. Replace mock lookup with API/database query
+2. Wire QR codes to `/v/[documentId]` URLs
+3. Add document issuance flow
+
+---
+
 ## 2026-06-26 — Phase 1: Foundation
 
 ### Completed
