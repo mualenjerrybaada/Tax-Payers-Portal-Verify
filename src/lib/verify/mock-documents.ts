@@ -15,7 +15,7 @@ const MOCK_DOCUMENTS: DocumentVerification[] = [
     issuedTo: "LOGISTICS SUPPORT SERVICES LTD",
     tin: "C0001096370",
     purpose: "To apply for award of contracts",
-    validUntil: "Dec 30 2026",
+    validUntil: "Dec 29 2026",
     taxOffice: "TAMALE WEST TSC",
   },
   {
@@ -39,7 +39,7 @@ const MOCK_DOCUMENTS: DocumentVerification[] = [
     issuedTo: "SUNRISE TRADING CO LTD",
     tin: "C0002201450",
     purpose: "To apply for award of contracts",
-    validUntil: "Dec 31 2026",
+    validUntil: "Dec 29 2026",
     taxOffice: "ACCRA CENTRAL TSC",
   },
   {
@@ -51,7 +51,7 @@ const MOCK_DOCUMENTS: DocumentVerification[] = [
     issuedTo: "COASTAL FREIGHT SERVICES LTD",
     tin: "C0003302781",
     purpose: "To apply for award of contracts",
-    validUntil: "Dec 30 2026",
+    validUntil: "Dec 29 2026",
     taxOffice: "TAKORADI TSC",
   },
 ];
