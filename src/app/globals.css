@@ -1,13 +1,33 @@
 @import "tailwindcss";
 
 :root {
+<<<<<<< HEAD
   --background: #ffffff;
   --foreground: #0f172a;
+=======
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --primary: #1e40af;
+  --primary-dark: #1e3a8a;
+  --accent: #0d9488;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --card: #ffffff;
+>>>>>>> origin/main
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+<<<<<<< HEAD
+=======
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+>>>>>>> origin/main
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -17,7 +37,10 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
 }
+<<<<<<< HEAD
 
 html {
   scroll-behavior: smooth;
 }
+=======
+>>>>>>> origin/main
